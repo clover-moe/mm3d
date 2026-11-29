@@ -1,4 +1,4 @@
-Maverick Model 3D
+<img src="mm3dlogo.png" width="20"> Maverick Model 3D
 -----------------
 
 Maverick Model 3D is a 3D model editor.  It was written and tested on Linux.
@@ -30,7 +30,7 @@ Documentation will be in /usr/local/share/doc/mm3d.
 For more detailed installation instructions, see the INSTALL file.
 See INSTALL.WIN32 for Windows-specific instructions.
 
-## Debian/Ubuntu
+## <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Openlogo-debianV2.svg/500px-Openlogo-debianV2.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20220905005628" width="20"> Debian/Ubuntu
 
 Build dependencies:
 
@@ -38,7 +38,7 @@ Build dependencies:
 
 qttranslations5-l10n can be used at run-time.
 
-## Fedora
+## <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Fedora_icon_%282021%29.svg/960px-Fedora_icon_%282021%29.svg.png?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=thumbnail" width="20"> Fedora
 
 Build dependencies:
 
@@ -46,7 +46,7 @@ Build dependencies:
 
 qt5-qttranslations can be used at run-time.
 
-## Arch Linux
+## <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Arch_Linux_%22Crystal%22_icon.svg/330px-Arch_Linux_%22Crystal%22_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230812231250" width="20"> Arch Linux
 
 Build dependencies:
 
@@ -54,7 +54,7 @@ Build dependencies:
 
 qt5-translations can be used at run-time.
 
-## openSUSE
+## <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/OpenSUSE_Logo.svg/330px-OpenSUSE_Logo.svg.png?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=thumbnail" width="20"> openSUSE
 
 Build dependencies:
 
@@ -62,7 +62,7 @@ Build dependencies:
 
 libqt5-qttranslations can be used at run-time.
 
-## macOS
+## <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/MacOS_logo_%282017%29.svg/960px-MacOS_logo_%282017%29.svg.png?utm_source=uk.wikipedia.org&utm_campaign=index&utm_content=thumbnail" width="20"> macOS
 
 To build a "Maverick Model 3D.app" AppBundle on macOS 10.14+,
 install homebrew from http://brew.sh and run the following commands.
